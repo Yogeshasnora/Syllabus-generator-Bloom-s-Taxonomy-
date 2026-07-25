@@ -52,3 +52,5 @@ syllabus-generator/
 ## Notes
 - Ollama must be running at `http://localhost:11434`
 - Output saved as UTF-8 `.txt` when save option is selected
+  All right are reserved
+  
